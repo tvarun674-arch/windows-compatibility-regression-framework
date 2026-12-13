@@ -1,0 +1,5 @@
+{
+  "runtime": {"argv":["{python}", "--version"], "contains":"Python 3"},
+  "unicode_paths": {"argv":["{python}", "-c", "import tempfile,pathlib;t=tempfile.TemporaryDirectory();p=pathlib.Path(t.name)/'résumé file';p.write_bytes(b'ok');print(p.read_bytes().decode())"],"contains":"ok"},
+  "expected_failure": {"argv":["{python}", "-c", "raise SystemExit(7)"], "exit":7}
+}
